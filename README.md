@@ -1,7 +1,7 @@
 # Absorb attention
 
 Code for the paper "Absorb attention: An abstention gate for the first-token sink that selective attention
-amplifies," submitted to Applied Soft Computing. It contains the model, the attention variants, the synthetic
+amplifies," submitted to Neurocomputing. It contains the model, the attention variants, the synthetic
 tasks, the data preparation, training, evaluation and benchmark code of every experiment in the paper, and the
 commands that run them.
 
